@@ -17,7 +17,7 @@ I'm challenging myself to complete 30 projects to improve my programming, proble
 
 | # | Project | Status |
 |---|---|---|
-| 01 | Number Guessing Game | ⬜ Not started |
+| 01 | Number Guessing Game | Completed ✅ | Mon,Dec 07
 | 02 | Advanced Calculator | ⬜ Not started |
 | 03 | Word Frequency Analyzer | ⬜ Not started |
 | 04 | Tic-Tac-Toe | ⬜ Not started |
@@ -64,9 +64,9 @@ I'm challenging myself to complete 30 projects to improve my programming, proble
 
 ## 📈 My Progress
 
-- Completed: 0/30
-- In progress: 0/30
-- Remaining: 30/30
+- Completed: 1/30
+- In progress: 1/30
+- Remaining: 28/30
 
 ## 📌 My Rules
 
